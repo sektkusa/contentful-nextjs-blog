@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "sys": {
+        "id": "cat-nextjs-basics",
+        "type": "Entry",
+        "contentType": { "sys": { "type": "Link", "linkType": "ContentType", "id": "category" } }
+      },
+      "fields": {
+        "title": { "en-US": "Next.js Basics" },
+        "slug": { "en-US": "nextjs-basics" }
+      }
+    },
+    {
+      "sys": {
+        "id": "cat-contentful-tips",
+        "type": "Entry",
+        "contentType": { "sys": { "type": "Link", "linkType": "ContentType", "id": "category" } }
+      },
+      "fields": {
+        "title": { "en-US": "Contentful Tips" },
+        "slug": { "en-US": "contentful-tips" }
+      }
+    },
+    {
+      "sys": {
+        "id": "cat-content-modeling",
+        "type": "Entry",
+        "contentType": { "sys": { "type": "Link", "linkType": "ContentType", "id": "category" } }
+      },
+      "fields": {
+        "title": { "en-US": "Content Modeling" },
+        "slug": { "en-US": "content-modeling" }
+      }
+    },
+    {
+      "sys": {
+        "id": "cat-performance-isr",
+        "type": "Entry",
+        "contentType": { "sys": { "type": "Link", "linkType": "ContentType", "id": "category" } }
+      },
+      "fields": {
+        "title": { "en-US": "Performance & ISR" },
+        "slug": { "en-US": "performance-isr" }
+      }
+    },
+    {
+      "sys": {
+        "id": "cat-seo-analytics",
+        "type": "Entry",
+        "contentType": { "sys": { "type": "Link", "linkType": "ContentType", "id": "category" } }
+      },
+      "fields": {
+        "title": { "en-US": "SEO & Analytics" },
+        "slug": { "en-US": "seo-analytics" }
+      }
+    },
+
+    {
+      "sys": {
+        "id": "post-getting-started",
+        "type": "Entry",
+        "contentType": { "sys": { "type": "Link", "linkType": "ContentType", "id": "post" } }
+      },
+      "fields": {
+        "title": { "en-US": "Getting Started with Contentful + Next.js" },
+        "slug": { "en-US": "getting-started-contentful-nextjs" },
+        "excerpt": { "en-US": "A quick, end-to-end setup for fetching Contentful content in a Next.js app." },
+        "content": {
+          "en-US": {
+            "nodeType": "document",
+            "data": {},
+            "content": [
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Overview — Create a Next.js app, add Contentful SDK, fetch entries.", "marks": [], "data": {} }] },
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Steps: 1) Create a Space and Content Model 2) Get CDA keys 3) Use getStaticProps to fetch posts.", "marks": [], "data": {} }] },
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Result — A working blog list rendering published entries.", "marks": [], "data": {} }] }
+            ]
+          }
+        },
+        "categories": {
+          "en-US": [
+            { "sys": { "type": "Link", "linkType": "Entry", "id": "cat-nextjs-basics" } },
+            { "sys": { "type": "Link", "linkType": "Entry", "id": "cat-contentful-tips" } }
+          ]
+        },
+        "publishedDate": { "en-US": "2025-08-21T10:00:00Z" }
+      }
+    },
+    {
+      "sys": {
+        "id": "post-modeling-blog",
+        "type": "Entry",
+        "contentType": { "sys": { "type": "Link", "linkType": "ContentType", "id": "post" } }
+      },
+      "fields": {
+        "title": { "en-US": "Modeling a Blog: Posts, Authors, and Categories" },
+        "slug": { "en-US": "modeling-a-blog-posts-authors-categories" },
+        "excerpt": { "en-US": "A pragmatic content model for a simple blog that scales." },
+        "content": {
+          "en-US": {
+            "nodeType": "document",
+            "data": {},
+            "content": [
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Why model matters — flexibility, reuse, governance.", "marks": [], "data": {} }] },
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Core types — Post, Category, Author.", "marks": [], "data": {} }] },
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Pitfalls — over-nesting and unversioned enums.", "marks": [], "data": {} }] }
+            ]
+          }
+        },
+        "categories": { "en-US": [{ "sys": { "type": "Link", "linkType": "Entry", "id": "cat-content-modeling" } }] },
+        "publishedDate": { "en-US": "2025-08-20T14:00:00Z" }
+      }
+    },
+    {
+      "sys": {
+        "id": "post-rich-text",
+        "type": "Entry",
+        "contentType": { "sys": { "type": "Link", "linkType": "ContentType", "id": "post" } }
+      },
+      "fields": {
+        "title": { "en-US": "Rendering Rich Text in Next.js" },
+        "slug": { "en-US": "rendering-rich-text-nextjs" },
+        "excerpt": { "en-US": "Use Contentful’s Rich Text renderer to output headings, lists, and links." },
+        "content": {
+          "en-US": {
+            "nodeType": "document",
+            "data": {},
+            "content": [
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Renderer — @contentful/rich-text-react-renderer.", "marks": [], "data": {} }] },
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Customize nodes like HEADING_2, HYPERLINK, and code blocks.", "marks": [], "data": {} }] },
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Embed assets/entries for richer content.", "marks": [], "data": {} }] }
+            ]
+          }
+        },
+        "categories": {
+          "en-US": [
+            { "sys": { "type": "Link", "linkType": "Entry", "id": "cat-contentful-tips" } },
+            { "sys": { "type": "Link", "linkType": "Entry", "id": "cat-nextjs-basics" } }
+          ]
+        },
+        "publishedDate": { "en-US": "2025-08-19T09:30:00Z" }
+      }
+    },
+    {
+      "sys": {
+        "id": "post-images-next-image",
+        "type": "Entry",
+        "contentType": { "sys": { "type": "Link", "linkType": "ContentType", "id": "post" } }
+      },
+      "fields": {
+        "title": { "en-US": "Images from Contentful with next/image" },
+        "slug": { "en-US": "images-contentful-next-image" },
+        "excerpt": { "en-US": "Optimize Contentful assets using Next.js Image component." },
+        "content": {
+          "en-US": {
+            "nodeType": "document",
+            "data": {},
+            "content": [
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Add images.ctfassets.net to next.config.js.", "marks": [], "data": {} }] },
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Provide width/height for layout stability.", "marks": [], "data": {} }] },
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Prioritize hero images for LCP.", "marks": [], "data": {} }] }
+            ]
+          }
+        },
+        "categories": { "en-US": [{ "sys": { "type": "Link", "linkType": "Entry", "id": "cat-nextjs-basics" } }] },
+        "publishedDate": { "en-US": "2025-08-18T16:10:00Z" }
+      }
+    },
+    {
+      "sys": {
+        "id": "post-isr-practice",
+        "type": "Entry",
+        "contentType": { "sys": { "type": "Link", "linkType": "ContentType", "id": "post" } }
+      },
+      "fields": {
+        "title": { "en-US": "Incremental Static Regeneration (ISR) in Practice" },
+        "slug": { "en-US": "incremental-static-regeneration-in-practice" },
+        "excerpt": { "en-US": "Make static pages refresh automatically using revalidate and webhooks." },
+        "content": {
+          "en-US": {
+            "nodeType": "document",
+            "data": {},
+            "content": [
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Time-based ISR — set revalidate to refresh in the background.", "marks": [], "data": {} }] },
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "On-demand ISR — webhook hits /api/revalidate to update immediately.", "marks": [], "data": {} }] }
+            ]
+          }
+        },
+        "categories": { "en-US": [{ "sys": { "type": "Link", "linkType": "Entry", "id": "cat-performance-isr" } }] },
+        "publishedDate": { "en-US": "2025-08-18T08:00:00Z" }
+      }
+    },
+    {
+      "sys": {
+        "id": "post-seo-metadata",
+        "type": "Entry",
+        "contentType": { "sys": { "type": "Link", "linkType": "ContentType", "id": "post" } }
+      },
+      "fields": {
+        "title": { "en-US": "SEO Metadata from Contentful" },
+        "slug": { "en-US": "seo-metadata-from-contentful" },
+        "excerpt": { "en-US": "Store and render page titles, descriptions, and OG images from the CMS." },
+        "content": {
+          "en-US": {
+            "nodeType": "document",
+            "data": {},
+            "content": [
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Model seoTitle, seoDescription, ogImage.", "marks": [], "data": {} }] },
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Use <Head> or metadata API.", "marks": [], "data": {} }] }
+            ]
+          }
+        },
+        "categories": { "en-US": [{ "sys": { "type": "Link", "linkType": "Entry", "id": "cat-seo-analytics" } }] },
+        "publishedDate": { "en-US": "2025-08-17T12:00:00Z" }
+      }
+    },
+    {
+      "sys": {
+        "id": "post-preview-api",
+        "type": "Entry",
+        "contentType": { "sys": { "type": "Link", "linkType": "ContentType", "id": "post" } }
+      },
+      "fields": {
+        "title": { "en-US": "Preview Draft Content with the Preview API" },
+        "slug": { "en-US": "preview-draft-content-contentful-preview-api" },
+        "excerpt": { "en-US": "Enable editorial review with draft previews in Next.js." },
+        "content": {
+          "en-US": {
+            "nodeType": "document",
+            "data": {},
+            "content": [
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Use preview.contentful.com with the Preview token.", "marks": [], "data": {} }] },
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Toggle a preview client when Next.js preview mode is active.", "marks": [], "data": {} }] }
+            ]
+          }
+        },
+        "categories": { "en-US": [{ "sys": { "type": "Link", "linkType": "Entry", "id": "cat-contentful-tips" } }] },
+        "publishedDate": { "en-US": "2025-08-16T18:20:00Z" }
+      }
+    },
+    {
+      "sys": {
+        "id": "post-multilanguage",
+        "type": "Entry",
+        "contentType": { "sys": { "type": "Link", "linkType": "ContentType", "id": "post" } }
+      },
+      "fields": {
+        "title": { "en-US": "Multi-language Content in Contentful + Next.js" },
+        "slug": { "en-US": "multi-language-content-contentful-nextjs" },
+        "excerpt": { "en-US": "Configure locales and render language toggles with fallback." },
+        "content": {
+          "en-US": {
+            "nodeType": "document",
+            "data": {},
+            "content": [
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Enable locales like en-US and es-ES in the Space.", "marks": [], "data": {} }] },
+              { "nodeType": "paragraph", "data": {}, "content": [{ "nodeType": "text", "value": "Query a specific locale or use fallbacks.", "marks": [], "data": {} }] }
+            ]
+          }
+        },
+        "categories": {
+          "en-US": [
+            { "sys": { "type": "Link", "linkType": "Entry", "id": "cat-content-modeling" } },
+            { "sys": { "type": "Link", "linkType": "Entry", "id": "cat-contentful-tips" } }
+          ]
+        },
+        "publishedDate": { "en-US": "2025-08-15T11:45:00Z" }
+      }
+    }
+  ],
+  "assets": [],
+  "locales": [
+    { "code": "en-US", "default": true, "name": "English (United States)" }
+  ]
+}
